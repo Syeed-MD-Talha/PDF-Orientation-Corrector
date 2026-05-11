@@ -1,0 +1,29 @@
+# Rust build artifacts
+/target/
+/target*/
+**/*.rs.bk
+
+# Local input/output data
+/pdfs/
+/output/
+/input_files/
+/corrected_output_test/
+/pdfium_downloads/
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.csv
+
+# Local scratch folders
+/codex_tmp_verify/
+
+# Environment / editor noise
+.env
+.env.*
+.venv/
+venv/
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
